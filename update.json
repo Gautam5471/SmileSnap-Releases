@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.smilesnap.app",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "releaseDate": "2026-12-02",
+  "minSdk": 26,
+  "downloadUrl": "https://github.com/Gautam5471/SmileSnap-Releases/releases/download/v1.0.1/SmileSnap-v1.0.1-release.apk",
+  "fileSizeBytes": 40516819,
+  "sha256": "46ec396afa3b2fda1cce45c802ae252b123e3f9d66962d64de06ac7f6ecd1758",
+  "releaseNotes": [
+    "Official SmileSnap v1.0.1 release"
+  ]
+}

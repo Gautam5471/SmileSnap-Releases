@@ -1,0 +1,23 @@
+name: Feature Request
+description: Suggest an improvement or new capability for SmileSnap
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **SmileSnap** better? Describe it below!
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: What would you like SmileSnap to do?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Why is this useful?
+      description: Describe the photography or usability scenario this solves.
+    validations:
+      required: true

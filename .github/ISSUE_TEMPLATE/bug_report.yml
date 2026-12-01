@@ -1,0 +1,56 @@
+name: Bug Report
+description: Report a crash, camera issue, UI bug, or update problem in SmileSnap
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue with **SmileSnap**. Please provide the details below so we can reproduce and fix it.
+  - type: input
+    id: app-version
+    attributes:
+      label: SmileSnap Version
+      description: Found in Settings → About / Software Update (e.g., 1.0.1)
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: input
+    id: device-info
+    attributes:
+      label: Device & Android Version
+      description: Device model and Android OS version
+      placeholder: "e.g., Pixel 8 / Android 15, realme Narzo 70 Turbo / Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Auto Smile Camera
+        - Manual Camera
+        - Landscape UI
+        - Photo Quality / Gallery
+        - Settings
+        - In-App Software Update
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open SmileSnap
+        2. Switch to ...
+        3. Observe ...
+    validations:
+      required: true
